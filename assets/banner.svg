@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Game Arena Pro">
+<title>Game Arena Pro — DSA visualizer &amp; educational game arena</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#121a30"/>
+</linearGradient>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+<path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+</pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#ff6e6e" stop-opacity=".32"/><stop offset="1" stop-color="#ff6e6e" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<rect width="1280" height="640" fill="url(#grid)"/>
+<circle cx="1170" cy="80" r="360" fill="url(#glow)"/>
+<circle cx="1170" cy="80" r="230" fill="none" stroke="#ff6e6e" stroke-opacity=".35" stroke-width="2"/>
+<line x1="815" y1="155" x2="815" y2="485" stroke="#ff6e6e" stroke-width="6"/>
+<line x1="815" y1="155" x2="1145" y2="155" stroke="#ff6e6e" stroke-width="6"/>
+<line x1="925" y1="155" x2="925" y2="485" stroke="#ff6e6e" stroke-width="6"/>
+<line x1="815" y1="265" x2="1145" y2="265" stroke="#ff6e6e" stroke-width="6"/>
+<line x1="1035" y1="155" x2="1035" y2="485" stroke="#ff6e6e" stroke-width="6"/>
+<line x1="815" y1="375" x2="1145" y2="375" stroke="#ff6e6e" stroke-width="6"/>
+<line x1="1145" y1="155" x2="1145" y2="485" stroke="#ff6e6e" stroke-width="6"/>
+<line x1="815" y1="485" x2="1145" y2="485" stroke="#ff6e6e" stroke-width="6"/>
+<path d="M840 180 L900 240 M900 180 L840 240" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+<path d="M1060 400 L1120 460 M1120 400 L1060 460" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+<circle cx="980" cy="320" r="35" fill="none" stroke="#ffd25a" stroke-width="10"/>
+<rect x="70" y="84" width="260" height="44" rx="22" fill="#ff6e6e"/>
+<text x="200" y="107" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="1" fill="#0a0e1a" text-anchor="middle" dominant-baseline="central">USMANJ-GRAPHICS</text>
+<text x="70" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Game Arena Pro</text>
+<text x="70" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">DSA visualizer &amp; educational game</text>
+<text x="70" y="376" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">arena</text>
+<line x1="70" y1="428" x2="300" y2="428" stroke="#ff6e6e" stroke-width="5"/>
+<text x="70" y="552" font-family="Consolas, 'Courier New', monospace" font-size="25" fill="#ff6e6e">C++ · OpenGL · GLFW</text>
+<text x="70" y="592" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#8c9bb4">github.com/UsmanJ-Graphics/TICK-TAC-TOE</text>
+</svg>
