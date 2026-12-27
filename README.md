@@ -1,38 +1,51 @@
-Game Arena Pro
-Game Arena Pro is a C++ based interactive visualizer and educational tool designed to demonstrate core data structures and algorithms through graphical simulations. The project utilizes GLFW and OpenGL for rendering and follows a modular structure for easy expansion.
+<p align="center"><img src="assets/banner.svg" alt="Game Arena Pro" width="100%"></p>
 
- **Features**
- Interactive Visualizer: Real-time graphical representation of various data structures and algorithmic processes.   
- 
- **Data Structure Support:**
- Linked Lists: Visualization of node-based structures, including Doubly Linked Lists (DNode).   
-Stacks & Queues: Demonstrations of basic operations like push, pop, and rear insertions.   
-Deque: Practical examples of double-ended queue operations.
+# Game Arena Pro
 
-**Algorithmic Demonstrations:**
+**A C++/OpenGL educational arena that visualizes data structures and algorithms through interactive, game-like modules.**
 
-Merge Sort: Visual breakdown of the "split and merge" process for linked lists.   
-Recursive Sorting: Simulations of sorting logic, such as recursive stack sorting.
- Custom GUI System: A built-in menu system for navigating between different educational modules (Parts 1 through 5).   
-Lightweight Text Rendering: Uses the stb_easy_font library for efficient bitmap font display in a 3D API environment.
- 
- **Technical Stack
+![C++](https://img.shields.io/badge/C%2B%2B-informational?style=flat-square) ![OpenGL](https://img.shields.io/badge/OpenGL-informational?style=flat-square) ![GLFW](https://img.shields.io/badge/GLFW-informational?style=flat-square) ![Algorithms](https://img.shields.io/badge/Algorithms-informational?style=flat-square)
 
- Language: C++   
- Graphics API: OpenGL / GLFW  
- Build System: Code::Blocks (Project files included: .cbp, .depend, .layout)   
- Utilities: * stb_image.h: For image loading and texture support.   stb_easy_font.h: For quad-based ASCII text rendering.   
- 
- **Project Structure
- 
- Main.cpp: Core application logic, GUI state management, and visualizer implementations.   
-stb_easy_font.h / stb_image.h: Public domain header-only libraries for graphics utilities.   
-GameArenaPro.exe: Compiled Windows executable for direct demonstration.   
-heartandbrain.cbp: Project configuration for the Code::Blocks IDE
+## Overview
 
-**How to Run**
+Game Arena Pro is an interactive visualizer and educational tool demonstrating core data structures and algorithms through graphical simulations, with a custom GUI menu system navigating five educational modules. (The repository keeps its original `TICK-TAC-TOE` name from an earlier iteration.) A screen recording and a prebuilt `GameArenaPro.exe` are included.
 
-Direct Execution: Run GameArenaPro.exe to launch the pre-compiled visualizer.   
-From Source: * Open heartandbrain.cbp in Code::Blocks.   
-Ensure you have the GLFW and OpenGL development libraries configured in your compiler settings.   
-Build and run the project.
+## Features
+
+- **Linked lists** — node-based visualization including doubly linked lists.
+- **Stacks, queues & deque** — push/pop and rear-insertion demonstrations.
+- **Algorithms** — merge-sort split/merge visualization for linked lists, recursive stack sorting, and more.
+- **Custom GUI** — built-in menu system for modules (Parts 1–5), mouse input and typed input screens.
+- **Text rendering** — `stb_easy_font` bitmap text inside the OpenGL scene; `stb_image` for textures.
+
+## Demo preview
+
+![Demo preview](assets/demo.svg)
+
+*Animated preview illustrating the project's visuals (not a screen capture). Replace with a real capture when available.*
+
+## Tech stack
+
+- C++
+- OpenGL
+- GLFW
+- Algorithms
+
+## Build & run
+
+Windows: run the included `GameArenaPro.exe`, or open `heartandbrain.cbp` in Code::Blocks (GLFW/OpenGL) and build from `Tick tack Toe/main.cpp`.
+
+## Project structure
+
+```text
+Tick tack Toe/main.cpp   core app, GUI state, visualizations
+Tick tack Toe/include|lib|src   GLFW/GLAD and sources
+```
+
+## Status
+
+Complete coursework project. Animated demo preview is an illustrative preview; the included MP4 is a real recording.
+
+---
+
+Built by [Usman Javed](https://github.com/UsmanJ-Graphics) · Graphics programmer & systems developer
